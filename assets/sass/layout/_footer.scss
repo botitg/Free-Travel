@@ -1,0 +1,69 @@
+.footer {
+    padding: 100px 0 70px 0;
+    display: flex;
+    align-items: center;
+    &__nav {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        justify-content: space-between;
+        &__left {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            .logo {
+                width: 98px;
+                height: 35px;
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+            }
+            .text {
+                @include main(400, $gray);
+                width: 70%;
+            }
+            .wrapper {
+                display: flex;
+                gap: 14px;
+                margin-top: 20px;
+                &__link {
+                    width: 32px;
+                    height: 32px;
+                    border: 1px solid #5b5f62;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 16px;
+                    transition: all 0.3s ease;
+                    color: $black;
+                    &:hover{
+                        color: $orange;
+                        border: 1px solid #F66F4D
+                    }
+                }
+            }
+        }
+        &__right{
+            display: flex;
+            align-items: start;
+            justify-content: space-between;
+            gap: 113px;
+            .item{
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+                &__title{
+                    @include subtitle(500, $black);
+                }
+                &__link{
+                    font-size: 14px;
+                    color: $light-gray;
+
+                }
+            }
+        }
+    }
+}

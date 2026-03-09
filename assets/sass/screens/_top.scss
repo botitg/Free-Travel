@@ -1,0 +1,105 @@
+.top {
+    padding: 70px 0;
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+        &__head {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            .title {
+                @include sectionTitle(600, $black);
+            }
+            .text {
+                @include main(400, #5b5f62);
+            }
+            .wrapper {
+                display: flex;
+                gap: 14px;
+                justify-content: center;
+                &__link {
+                    padding: 10px 20px;
+                    background-color: transparent;
+                    border: 1px solid #3d3d3d;
+                    border-radius: 30px;
+                    transition: all 0.3s ease;
+                    color: $black;
+                    font-size: 14px;
+                    &:hover {
+                        color: $white;
+                        background-color: $black;
+                    }
+                }
+            }
+        }
+        &__main {
+            display: grid;
+            grid-template-columns: 1.5fr 3fr 1fr 2fr;
+            grid-template-rows: repeat(2, 250px);
+            grid-gap: 15px 30px;
+            grid-template-areas:
+                'first-top second-top three-top three-top'
+                'first-bottom second-top three-bottom four-bottom';
+            .card {
+                align-items: flex-start;
+                padding: 24px;
+                border-radius: 20px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                background-repeat: no-repeat;
+                background-size: cover;
+                background-position: center;
+                &__number {
+                    padding: 5px 15px;
+                    border-radius: 30px;
+                    background-color: $white;
+                    font-size: 14px;
+                    color: $black;
+                    transition: all 0.3s ease;
+                    &:hover {
+                        background-color: $black;
+                        color: $white;
+                    }
+                }
+                &__wrapper{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 7px;
+                    &__title{
+                        @include subtitle(600, $white)
+                    }
+                    &__text{
+                        @include main(400, $white)
+                    }
+                }
+            }
+            .card:nth-child(1) {
+                grid-area: first-top;
+                background-image: url('../../img/home/top-img1.png');
+            }
+            .card:nth-child(2) {
+                grid-area: second-top;
+                background-image: url('../../img/home/top-img2.png');
+            }
+            .card:nth-child(3) {
+                grid-area: three-top;
+                background-image: url('../../img/home/top-img3.png');
+            }
+            .card:nth-child(4) {
+                grid-area: first-bottom;
+                background-image: url('../../img/home/top-img4.png');
+            }
+            .card:nth-child(5) {
+                grid-area: three-bottom;
+                background-image: url('../../img/home/top-img5.png');
+            }
+            .card:nth-child(6) {
+                grid-area: four-bottom;
+                background-image: url('../../img/home/top-img6.png');
+            }
+        }
+    }
+}

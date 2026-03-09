@@ -1,0 +1,96 @@
+.categories {
+    padding: 30px 0;
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+        &__head {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+            justify-content: space-between;
+            .wrapper {
+                display: flex;
+                flex-direction: column;
+                gap: 24px;
+                &__title {
+                    font-size: 56px;
+                    font-weight: 600;
+                    color: #2d3134;
+                }
+                &__text {
+                    font-size: 16px;
+                    font-weight: 400;
+                    color: #5b5f62;
+                    max-width: 350px;
+                }
+            }
+            .wrap {
+                display: flex;
+                gap: 10px;
+                .btns__next,
+                .btns__prev {
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    width: 54px;
+                    height: 54px;
+                    border-radius: 50%;
+                    background-color: transparent;
+                    border: 1px solid #2d3134;
+                    cursor: pointer;
+                    transition: all 0.3s ease;
+                    &:hover {
+                        background-color: #2d3134;
+                        color: $white;
+                    }
+                }
+            }
+        }
+        .wrapper {
+            .swiper {
+                height: 500px;
+            }
+            .swiper-slide {
+                position: relative;
+                width: 150px;
+                height: 260px;
+                background-image: url('../../img/home/categories-img1.png');
+                background-repeat: no-repeat;
+                background-size: cover;
+                opacity: 0.7;
+                transition: all 0.3s ease;
+
+                img {
+                    width: 100%;
+                }
+                .title {
+                    font-size: 26px;
+                    margin-top: 20px;
+                    margin-left: 50px;
+                }
+                &:hover {
+                    opacity: 1;
+                }
+                &:hover .swiper-slide__link__text {
+                    opacity: 1;
+                }
+                &__link {
+                    cursor: pointer;
+                    position: relative;
+                    &__text {
+                        transition: all 0.3s ease;
+                        position: absolute;
+                        top: 50%;
+                        left: 32%;
+                        transform: translateY(-350%);
+                        color: $white;
+                        font-size: 25px;
+                        font-weight: 600;
+                        opacity: 0;
+                    }
+                }
+            }
+        }
+    }
+}

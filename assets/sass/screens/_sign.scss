@@ -1,0 +1,61 @@
+.sign {
+    padding: 60px 0;
+    &__content {
+        background-image: url('../../img/home/sign-img1.png');
+        padding: 75px;
+        background-color: #ffd482;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+        border-radius: 30px;
+        &__title {
+            @include sectionTitle(600, $black);
+        }
+        &__text {
+            @include main(400, $gray);
+            width: 40%;
+            margin: 0 auto;
+            margin-bottom: 34px;
+        }
+        &__form {
+            .label {
+                position: relative;
+                &__inp {
+                    padding: 23px 156px;
+                    border-radius: 12px;
+                    background-color: $white;
+                    &:focus ~ .text{
+                        top: -20px;
+                        left: 15px;
+                        color: black;
+                    }
+                }
+                &__icon {
+                    position: absolute;
+                    top: 50%;
+                    right: 10px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    width: 40px;
+                    height: 40px;
+                    box-shadow: 0px 5px 14px 0px #f7674340;
+                    background-color: #f66f4d;
+                    border-radius: 12px;
+                    color: $white;
+                    transform: translateY(-50%);
+                }
+                .text {
+                    position: absolute;
+                    left: 20px;
+                    top: 50%;
+                    color: #5b5f62;
+                    font-size: 14px;
+                    transition: all 0.3s ease;
+                    transform: translateY(-50%);
+                }
+            }
+        }
+    }
+}

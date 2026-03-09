@@ -1,0 +1,98 @@
+.popular {
+    padding: 30px 0;
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+        &__head {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            justify-content: space-between;
+            .title {
+                width: 30%;
+                @include sectionTitle(600, $black);
+            }
+            .wrapper {
+                display: flex;
+                gap: 10px;
+                .btns__next2,
+                .btns__prev2 {
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    width: 54px;
+                    height: 54px;
+                    border-radius: 50%;
+                    background-color: transparent;
+                    border: 1px solid #2d3134;
+                    cursor: pointer;
+                    transition: all 0.3s ease;
+                    &:hover {
+                        background-color: #2d3134;
+                        color: $white;
+                    }
+                }
+            }
+        }
+        &__main {
+            position: relative;
+            overflow: hidden;
+            .swiper2 {
+                overflow: hidden;
+                position: relative;
+                width: 100%;
+                .swiper-slide {
+                    width: 100%;
+                    padding: 12px;
+                    border-radius: 16px;
+                    background-color: #faf8ed;
+                    border: 2px solid #ffffff;
+                    box-shadow: 0px 24px 90px 0px #c0bca138;
+                    overflow: hidden;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 24px;
+                    img {
+                        display: block;
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                        border-radius: 16px;
+                    }
+                    .wrapper {
+                        display: flex;
+                        flex-direction: column;
+                        gap: 7px;
+                        &__title {
+                            @include subtitle(600, $black);
+                        }
+                        &__text {
+                            font-size: 14px;
+                            color: #5b5f62;
+                        }
+                    }
+                    .wrap {
+                        display: flex;
+                        gap: 10px;
+                        align-items: center;
+                        justify-content: space-between;
+                        &__text {
+                            @include main(300, #5b5f62);
+                            span {
+                                @include subtitle(600, $black);
+                            }
+                        }
+                        &__link {
+                            padding: 12px 16px;
+                            background-color: #2d3134;
+                            color: $white;
+                            border-radius: 46px;
+                            cursor: pointer;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

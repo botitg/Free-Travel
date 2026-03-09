@@ -1,0 +1,63 @@
+.header {
+    position: fixed;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    z-index: 999;
+    background-color: #FAF8ED;
+    &__nav {
+        display: flex;
+        gap: 40px;
+        align-items: center;
+        justify-content: space-between;
+        &__list {
+            display: flex;
+            gap: 70px;
+            align-items: center;
+            .logo {
+                width: 98px;
+                height: 35px;
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+            }
+            .wrapper {
+                display: flex;
+                gap: 35px;
+                &__link {
+                    @include main(400, $blue);
+                    position: relative;
+                    &::before {
+                        content: '';
+                        width: 25%;
+                        height: 2px;
+                        background-color: $orange;
+                        position: absolute;
+                        opacity: 0;
+                        left: 0;
+                        bottom: -2px;
+                        transition: all 0.3s ease;
+                    }
+                    &:hover::before {
+                        opacity: 1;
+                    }
+                }
+            }
+        }
+        &__link{
+            padding: 19px 34px;
+            border: 1px solid $orange;
+            @include main(500, $orange);
+            border-radius: 27px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            i{
+                font-size: 14px;
+            }
+        }
+    }
+}
